@@ -1,37 +1,37 @@
-=head1 New World Crafting Calculator - Documentation
+# New World Crafting Calculator - Documentation
 
-=for html <img src="https://github.com/involvex/newworld-dailycraft-calc/blob/5c79b10bccd7a69dba2b77deb71415c2616194b9/docs/logo.png" alt="New World Crafting Calculator" style="display: block; margin: 0 auto; max-width: 200px;">
+![New World Crafting Calculator](https://github.com/involvex/newworld-dailycraft-calc/blob/5c79b10bccd7a69dba2b77deb71415c2616194b9/docs/logo.png)
 
-=head2 Quick Access
+## Quick Access
 
-=over 4
+- [📖 Open Documentation in New Tab](https://involvex.github.io/newworld-dailycraft-calc/documentation.html)
+- [🚀 Launch Calculator](https://involvex.github.io/newworld-dailycraft-calc/)
 
-=item * L<📖 Open Documentation in New Tab|https://involvex.github.io/newworld-dailycraft-calc/documentation.html>
+---
 
-=item * L<🚀 Launch Calculator|https://involvex.github.io/newworld-dailycraft-calc/>
+## Documentation
 
-=back
+<iframe 
+  src="https://involvex.github.io/newworld-dailycraft-calc/documentation.html"
+  width="100%" 
+  height="800"
+  frameborder="0"
+  style="border: 1px solid #374151; border-radius: 8px; background: #1f2937;"
+  title="New World Crafting Calculator Documentation">
+  
+  **Unable to load documentation iframe.**
+  
+  Please visit the [documentation directly](https://involvex.github.io/newworld-dailycraft-calc/documentation.html).
+</iframe>
 
-=head2 Documentation
+---
 
-You can view the full documentation here:
+## Links
 
-L<LIVE DOCUMENTATION|https://involvex.github.io/newworld-dailycraft-calc/documentation.html>
+- **GitHub Repository**: [involvex/newworld-dailycraft-calc](https://github.com/involvex/newworld-dailycraft-calc)
+- **Live Application**: [involvex.github.io/newworld-dailycraft-calc](https://involvex.github.io/newworld-dailycraft-calc/)
+- **Support Development**: [PayPal](https://paypal.me/involvex)
 
-B<Note:> If the documentation link does not work, please copy and paste it into your browser: https://involvex.github.io/newworld-dailycraft-calc/documentation.html
+---
 
-=for html <iframe src="https://involvex.github.io/newworld-dailycraft-calc/documentation.html" width="100%" height="800" frameborder="0" style="border: 1px solid #374151; border-radius: 8px; background: #1f2937; min-height: 600px;" sandbox="allow-scripts allow-same-origin allow-popups allow-forms" loading="lazy" title="New World Crafting Calculator Documentation"></iframe>
-
-=head2 Links
-
-=over 4
-
-=item * B<GitHub Repository>: L<involvex/newworld-dailycraft-calc|https://github.com/involvex/newworld-dailycraft-calc>
-
-=item * B<Live Application>: L<involvex.github.io/newworld-dailycraft-calc|https://involvex.github.io/newworld-dailycraft-calc/>
-
-=item * B<Support Development>: L<PayPal|https://paypal.me/involvex>
-
-=back
-
-I<Created with ❤️ by> B<Involvex>
+*Created with ❤️ by **Involvex***
