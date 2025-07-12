@@ -1,185 +1,37 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            'inter': ['Inter', 'sans-serif'],
-          },
-          colors: {
-            'nw-gold': '#F4E5A6',
-            'nw-bronze': '#CD7F32',
-          }
-        }
-      }
-    }
-  </script>
-  <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <meta name="description" content="New World Crafting Calculator documentation - featuring OCR inventory detection, customizable hotkeys, persistent configuration, and advanced crafting tree visualization." />
-  <title>New World Crafting Calculator - Documentation</title>
-  <style>
-    body {
-      font-family: 'Inter', sans-serif;
-      background: radial-gradient(ellipse at top, #232526 0%, #414345 100%);
-    }
-    .nw-title {
-      font-family: 'UnifrakturCook', cursive;
-      letter-spacing: 2px;
-      color: #F4E5A6;
-      text-shadow: 2px 2px 8px rgba(0,0,0,0.8), 0 0 12px rgba(244,229,166,0.6);
-    }
-    .nw-section {
-      background: rgba(31, 41, 55, 0.9);
-      border-radius: 1rem;
-      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
-      border: 1px solid rgba(244,229,166,0.2);
-      -webkit-backdrop-filter: blur(10px);
-      backdrop-filter: blur(10px);
-    }
-    .feature-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.5rem;
-    }
-    .feature-card {
-      background: rgba(55, 65, 81, 0.8);
-      border: 1px solid rgba(244,229,166,0.15);
-      border-radius: 0.75rem;
-      padding: 1.5rem;
-      transition: all 0.3s ease;
-    }
-    .feature-card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 25px rgba(244,229,166,0.1);
-      border-color: rgba(244,229,166,0.3);
-    }
-    .version-badge {
-      background: linear-gradient(135deg, #F4E5A6, #CD7F32);
-      color: #1f2937;
-      font-weight: 600;
-      padding: 0.25rem 0.75rem;
-      border-radius: 9999px;
-      font-size: 0.875rem;
-    }
-    .tech-tag {
-      background: rgba(244,229,166,0.1);
-      border: 1px solid rgba(244,229,166,0.3);
-      color: #F4E5A6;
-      padding: 0.25rem 0.75rem;
-      border-radius: 0.5rem;
-      font-size: 0.875rem;
-      font-weight: 500;
-    }
-    }
-    .iframe-container {
-      background: rgba(31, 41, 55, 0.9);
-      border-radius: 1rem;
-      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
-      border: 1px solid rgba(244,229,166,0.2);
-      overflow: hidden;
-      height: 80vh;
-      min-height: 600px;
-    }
-    .documentation-iframe {
-      width: 100%;
-      height: 100%;
-      border: none;
-      border-radius: 1rem;
-    }
-    .fallback-link {
-      background: linear-gradient(135deg, #3B82F6, #1E40AF);
-      color: white;
-      text-decoration: none;
-      padding: 0.75rem 1.5rem;
-      border-radius: 0.5rem;
-      font-weight: 600;
-      transition: all 0.3s ease;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    .fallback-link:hover {
-      background: linear-gradient(135deg, #1E40AF, #1E3A8A);
-      transform: translateY(-1px);
-      box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
-    }
-  </style>
-</head>
-<body class="min-h-screen text-gray-100">
-  <div class="max-w-7xl mx-auto p-4 lg:p-6">
-    <!-- Header -->
-    <header class="text-center mb-8">
-      <div class="mb-4">
-        <img src="https://github.com/involvex/newworld-dailycraft-calc/blob/5c79b10bccd7a69dba2b77deb71415c2616194b9/docs/logo.png" alt="New World Crafting Calculator" class="mx-auto mb-4 h-16 w-auto opacity-90 filter drop-shadow-lg" />
-        <h1 class="text-4xl font-bold nw-title mb-2">New World Crafting Calculator</h1>
-        <p class="text-lg text-gray-300">Documentation</p>
-      </div>
-      
-      <div class="flex items-center justify-center gap-4 mb-4">
-        <a href="https://involvex.github.io/newworld-dailycraft-calc/documentation.html" 
-           target="_blank" 
-           class="fallback-link">
-          <span>🔗</span>
-          Open in New Tab
-        </a>
-        <a href="https://involvex.github.io/newworld-dailycraft-calc/" 
-           target="_blank" 
-           class="fallback-link">
-          <span>🚀</span>
-          Launch Calculator
-        </a>
-      </div>
-    </header>
+# New World Crafting Calculator - Documentation
 
-    <!-- Documentation Frame -->
-    <div class="iframe-container">
-      <iframe 
-        src="https://involvex.github.io/newworld-dailycraft-calc/documentation.html"
-        class="documentation-iframe"
-        title="New World Crafting Calculator Documentation"
-        loading="lazy"
-        sandbox="allow-scripts allow-same-origin allow-popups allow-forms">
-        <div class="p-8 text-center">
-          <h2 class="text-2xl font-bold text-yellow-300 mb-4">Unable to Load Documentation</h2>
-          <p class="text-gray-300 mb-6">
-            Your browser doesn't support iframes or the documentation couldn't be loaded.
-          </p>
-          <a href="https://involvex.github.io/newworld-dailycraft-calc/documentation.html" 
-             target="_blank" 
-             class="fallback-link">
-            <span>📖</span>
-            View Documentation Directly
-          </a>
-        </div>
-      </iframe>
-    </div>
-    
-    <!-- Footer -->
-    <footer class="text-center py-6 mt-8">
-      <div class="text-sm text-gray-400 space-y-2">
-        <p>
-          <a href="https://github.com/involvex/newworld-dailycraft-calc" 
-             class="text-blue-400 hover:text-blue-300 underline transition-colors"
-             target="_blank" rel="noopener noreferrer">
-            GitHub Repository
-          </a>
-          <span class="mx-2">•</span>
-          <a href="https://paypal.me/involvex" 
-             class="text-blue-400 hover:text-blue-300 underline transition-colors"
-             target="_blank" rel="noopener noreferrer">
-            Support Development
-          </a>
-        </p>
-        <p class="text-xs text-gray-500">
-          Created with ❤️ by <span class="text-yellow-400 font-semibold">Involvex</span>
-        </p>
-      </div>
-    </footer>
-  </div>
-</body>
-</html>
+![New World Crafting Calculator](https://github.com/involvex/newworld-dailycraft-calc/blob/5c79b10bccd7a69dba2b77deb71415c2616194b9/docs/logo.png)
+
+## Quick Access
+
+- [📖 Open Documentation in New Tab](https://involvex.github.io/newworld-dailycraft-calc/documentation.html)
+- [🚀 Launch Calculator](https://involvex.github.io/newworld-dailycraft-calc/)
+
+---
+
+## Documentation
+
+<iframe 
+  src="https://involvex.github.io/newworld-dailycraft-calc/documentation.html"
+  width="100%" 
+  height="800"
+  frameborder="0"
+  style="border: 1px solid #374151; border-radius: 8px; background: #1f2937;"
+  title="New World Crafting Calculator Documentation">
+  
+  **Unable to load documentation iframe.**
+  
+  Please visit the [documentation directly](https://involvex.github.io/newworld-dailycraft-calc/documentation.html).
+</iframe>
+
+---
+
+## Links
+
+- **GitHub Repository**: [involvex/newworld-dailycraft-calc](https://github.com/involvex/newworld-dailycraft-calc)
+- **Live Application**: [involvex.github.io/newworld-dailycraft-calc](https://involvex.github.io/newworld-dailycraft-calc/)
+- **Support Development**: [PayPal](https://paypal.me/involvex)
+
+---
+
+*Created with ❤️ by **Involvex***
