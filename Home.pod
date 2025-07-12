@@ -1,3 +1,5 @@
+=encoding UTF-8
+
 =head1 New World Crafting Calculator - Documentation
 
 =for html <img src="https://github.com/involvex/newworld-dailycraft-calc/blob/5c79b10bccd7a69dba2b77deb71415c2616194b9/docs/logo.png" alt="New World Crafting Calculator" style="display: block; margin: 0 auto; max-width: 200px;">
